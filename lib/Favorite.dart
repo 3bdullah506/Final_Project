@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'Home.dart'; // للوصول إلى قائمة favoriteBooks
 
 class Favorite extends StatefulWidget {
+  const Favorite({super.key});
+
   @override
   _FavoriteState createState() => _FavoriteState();
 }
