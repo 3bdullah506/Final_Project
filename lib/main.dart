@@ -9,13 +9,15 @@ void main() {
 }
 
 class MyLibraryApp extends StatefulWidget {
+  const MyLibraryApp({super.key});
+
   @override
   _MyLibraryAppState createState() => _MyLibraryAppState();
 }
 
 class _MyLibraryAppState extends State<MyLibraryApp> {
   int _selectedIndex = 0;
-
+ 
   final List<Widget> _pages = [
     Home(),
     Search(),

@@ -122,7 +122,9 @@ class Home extends StatelessWidget {
       "رحلة إلى الفضاء"
     ],
   };
-
+  
+  Home({super.key});
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -161,11 +163,11 @@ class CategoryCard extends StatefulWidget {
   final List<String> books;
 
   const CategoryCard({
-    Key? key,
+    super.key,
     required this.title,
     required this.image,
     required this.books,
-  }) : super(key: key);
+  });
 
   @override
   _CategoryCardState createState() => _CategoryCardState();
@@ -241,10 +243,10 @@ class CategoryBooksScreen extends StatefulWidget {
   final List<String> books;
 
   const CategoryBooksScreen({
-    Key? key,
+    super.key,
     required this.title,
     required this.books,
-  }) : super(key: key);
+  });
 
   @override
   _CategoryBooksScreenState createState() => _CategoryBooksScreenState();
